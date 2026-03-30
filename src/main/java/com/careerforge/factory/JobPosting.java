@@ -5,7 +5,7 @@ import java.util.Date;
 import java.util.List;
 
 public interface JobPosting {
-    public int getJobId();
+    public String getJobId();
     public String getTitle();
     public String getCompany();
     public String getLocation();

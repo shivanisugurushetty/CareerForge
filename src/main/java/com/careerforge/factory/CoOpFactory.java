@@ -5,7 +5,7 @@ import java.util.Arrays;
 import java.util.Date;
 import java.util.Map;
 
-public class CoOpFactory extends JobPostingfactory{
+public class CoOpFactory extends JobPostingFactory{
 
     /**
      * Creates a CoOpPosting from the provided details map.
@@ -17,7 +17,7 @@ public class CoOpFactory extends JobPostingfactory{
     @Override
     public JobPosting createPosting(Map<String, String> details) {
         try {
-            int jobId           = Integer.parseInt(details.get("jobId"));
+            String jobId           = details.get("jobId");
             Date deadline       = new SimpleDateFormat("yyyy-MM-dd").parse(details.get("deadline"));
             String rotationCycle = details.getOrDefault("rotationCycle", "6 months");
             int durationMonths  = Integer.parseInt(details.getOrDefault("durationMonths", "6"));

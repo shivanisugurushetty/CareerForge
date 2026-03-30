@@ -5,7 +5,7 @@ import java.util.Arrays;
 import java.util.Date;
 import java.util.Map;
 
-public class InternshipFactory extends JobPostingfactory{
+public class InternshipFactory extends JobPostingFactory{
 
     /**
      * Creates a FullTimePosting from the provided details map.
@@ -18,7 +18,7 @@ public class InternshipFactory extends JobPostingfactory{
     @Override
     public JobPosting createPosting(Map<String, String> details) {
         try {
-            int jobId          = Integer.parseInt(details.get("jobId"));
+            String jobId          = details.get("jobId");
             Date deadline      = new SimpleDateFormat("yyyy-MM-dd").parse(details.get("deadline"));
             String duration    = details.getOrDefault("duration", "3 months");
             double stipend     = Double.parseDouble(details.getOrDefault("stipend", "0"));

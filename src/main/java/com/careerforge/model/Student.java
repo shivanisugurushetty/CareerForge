@@ -1,4 +1,5 @@
 package main.java.com.careerforge.model;
+import java.util.ArrayList;
 import java.util.List;
 import main.java.com.careerforge.builder.Resume;
 import main.java.com.careerforge.decorator.BaseApplication;
@@ -15,16 +16,17 @@ public class Student extends User{
         this.major = major;
         this.gpa = gpa;
         this.graduationYear = graduationYear;
+        this.applications = new ArrayList<>();
     }
 
     public Student(String userId, String firstName, String lastName, String email, String password) {
         super(userId, firstName, lastName, email, password);
         this.major = "";
         this.gpa = 0.0;
+        this.applications = new ArrayList<>();
         this.graduationYear = 0;
     }
 
-    //Getters
     public String getMajor() {
         return major;
     }
@@ -41,7 +43,6 @@ public class Student extends User{
         return resume;
     }
 
-    // Setters
     public void setMajor(String major) {
         this.major = major;
     }
@@ -58,14 +59,12 @@ public class Student extends User{
         this.resume = resume;
     }
 
-    // add application to Student profile
     public void addApplication(BaseApplication app) {
         applications.add(app);
     }
 
     @Override
     public String toString() {
-        // TODO Auto-generated method stub
         return super.toString() + " | Major: " + major
             + " | GPA: " + gpa + " | Grad: " + graduationYear;
     }

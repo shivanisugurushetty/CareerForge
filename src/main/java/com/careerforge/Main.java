@@ -8,7 +8,7 @@ import main.java.com.careerforge.factory.JobPosting;
 import main.java.com.careerforge.model.Employer;
 import main.java.com.careerforge.model.Student;
 
-public class MainApplication {
+public class Main {
     public static void main(String[] args) {
 
         // Resume Builder

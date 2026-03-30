@@ -25,7 +25,6 @@ public class Project {
 
     @Override
     public String toString() {
-        // TODO Auto-generated method stub
         return name + " [" + technologies + "]: " + description;
     }
 }

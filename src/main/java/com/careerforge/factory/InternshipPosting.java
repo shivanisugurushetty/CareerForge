@@ -4,7 +4,7 @@ import java.util.Date;
 import java.util.List;
 
 public class InternshipPosting implements JobPosting{
-    private int jobId;
+    private String jobId;
     private String title;
     private String company;
     private String location;
@@ -15,7 +15,7 @@ public class InternshipPosting implements JobPosting{
     private double stipend;
     private boolean academicCredit;
 
-    public InternshipPosting(int jobId, String title, String company, String location,
+    public InternshipPosting(String jobId, String title, String company, String location,
         List<String> requiredSkills, Date deadline, String status,
         String duration, double stipend, boolean academicCredit) {
         this.jobId = jobId;
@@ -31,7 +31,7 @@ public class InternshipPosting implements JobPosting{
     }
 
     @Override
-    public int getJobId() { return jobId; }
+    public String getJobId() { return jobId; }
 
     @Override
     public String getTitle() { return title; }

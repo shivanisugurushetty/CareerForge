@@ -4,7 +4,7 @@ import java.util.Date;
 import java.util.List;
 
 public class FullTimePosting implements JobPosting{
-    private int jobId;
+    private String jobId;
     private String title;
     private String company;
     private String location;
@@ -16,7 +16,7 @@ public class FullTimePosting implements JobPosting{
     private boolean hasBenefits;
     private double signingBonus;
 
-    public FullTimePosting(int jobId, String title, String company, String location,
+    public FullTimePosting(String jobId, String title, String company, String location,
         List<String> requiredSkills, Date deadline, String status,
         double salaryMin, double salaryMax,
         boolean hasBenefits, double signingBonus) {
@@ -33,7 +33,7 @@ public class FullTimePosting implements JobPosting{
         this.signingBonus = signingBonus;
     }
 
-    @Override public int getJobId()               { return jobId; }
+    @Override public String getJobId()               { return jobId; }
     @Override public String getTitle()               { return title; }
     @Override public String getCompany()             { return company; }
     @Override public String getLocation()            { return location; }
