@@ -1,8 +1,0 @@
-{
-    "java.project.sourcePaths": [
-        // "src/main/java/com/careerforge/model",
-        // "src/main/java/com/careerforge/decorator",
-        // "src/main/java/com/careerforge/builder",
-        "src"
-    ]
-}
