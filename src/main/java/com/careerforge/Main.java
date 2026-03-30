@@ -11,7 +11,6 @@ import main.java.com.careerforge.model.Student;
 public class Main {
     public static void main(String[] args) {
 
-        // Resume Builder
         Student student = new Student("st1", "John","Doe",  "j@northeastern.edu", 
         "password", "Computer", 4.00, 2026);
 
@@ -29,10 +28,8 @@ public class Main {
         student.setResume(resume);
         System.out.println(resume);
 
-        // Job Posting
         Employer admin = new Employer("admin1", "Admin", "One", "admin@gmail.com", "Admin123", "Company1");
         
-        // Date deadline = new SimpleDateFormat("yyyy-MM-dd").parse("2026-05-01");
         Map<String, String> details = new HashMap<>();
         details.put("jobId", "1");
         details.put("title", "Software Engineer Intern");

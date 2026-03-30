@@ -32,15 +32,6 @@ public class ResumeBuilder {
         return this;
     }
 
-    // USAGE: 
-    // Resume resume = new ResumeBuilder()
-    //     .setEducation(new Education("Northeastern University", "MS Software Engineering", 4.00))
-    //     .addSkill("Java")
-    //     .addExperience(new Experience("Company1", "SWE", "2 years", "SDE "))
-    //     .addProject(new Project("CareerForge", "Java", "Career services platform"))
-    //     .addCertification("AWS")
-    //     .build();
-
     public Resume build() {
         return resume;
     }

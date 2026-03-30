@@ -10,7 +10,6 @@ public class Resume {
     private List<Project> projects;
     private List<String> certifications;
 
-    // Package-private constructor — only ResumeBuilder should instantiate this
     Resume() {
         this.skills         = new ArrayList<>();
         this.experiences    = new ArrayList<>();
@@ -18,14 +17,12 @@ public class Resume {
         this.certifications = new ArrayList<>();
     }
 
-    // ---------- Setters (package-private, used only by ResumeBuilder) ----------
     void setEducation(Education education)        { this.education = education; }
     void addSkill(String skill)                   { this.skills.add(skill); }
     void addExperience(Experience experience)     { this.experiences.add(experience); }
     void addProject(Project project)              { this.projects.add(project); }
     void addCertification(String certification)   { this.certifications.add(certification); }
 
-    // ---------- Getters (public) ----------
     public Education getEducation()              { return education; }
     public List<String> getSkills()              { return skills; }
     public List<Experience> getExperiences()     { return experiences; }

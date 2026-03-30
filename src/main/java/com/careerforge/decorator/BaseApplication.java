@@ -71,7 +71,6 @@ public class BaseApplication implements ApplicationComponent {
         return statusHistory;
     }
 
-    // Delegate state actions to current state
     public void submit() {
         currentState.submit(this);
     }

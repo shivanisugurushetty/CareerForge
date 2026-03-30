@@ -24,12 +24,10 @@ public class FullTimeFactory extends JobPostingFactory{
             boolean hasBenefits = Boolean.parseBoolean(details.getOrDefault("hasBenefits", "false"));
             double signingBonus = Double.parseDouble(details.getOrDefault("signingBonus", "0"));
 
-            // Validate salary range
             if (salaryMin > salaryMax) {
                 throw new IllegalArgumentException("salaryMin (" + salaryMin + ") cannot be greater than salaryMax (" + salaryMax + ")");
             }
 
-            // Create and return the FullTimePosting
             return new FullTimePosting(
                 jobId,
                 details.get("title"),
