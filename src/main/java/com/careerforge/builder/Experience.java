@@ -31,7 +31,6 @@ public class Experience {
 
     @Override
     public String toString() {
-        // TODO Auto-generated method stub
         return role + ", " + company + " (" + duration + "): " + description;
     }
 }

@@ -13,10 +13,6 @@ public class Admin extends User{
         return role;
     }
 
-    /**
-     * Placeholder — real dashboard logic lives in AdminMenu / CareerPortal.
-     * Admin can call this to signal intent; the menu layer handles printing.
-     */
     public void viewDashboard() {
         System.out.println("[Admin: " + firstName + " " + lastName + "] Opening dashboard...");
     }
@@ -27,7 +23,6 @@ public class Admin extends User{
 
     @Override
     public String toString() {
-        // TODO Auto-generated method stub
         return super.toString() + " | Admin role: " + role;
     }
 

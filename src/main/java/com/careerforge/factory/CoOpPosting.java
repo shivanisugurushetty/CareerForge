@@ -4,7 +4,7 @@ import java.util.Date;
 import java.util.List;
 
 public class CoOpPosting implements JobPosting{
-    private int jobId;
+    private String jobId;
     private String title;
     private String company;
     private String location;
@@ -14,7 +14,7 @@ public class CoOpPosting implements JobPosting{
     private String rotationCycle;
     private int durationMonths;
 
-    public CoOpPosting(int jobId, String title, String company, String location,
+    public CoOpPosting(String jobId, String title, String company, String location,
         List<String> requiredSkills, Date deadline, String status,
         String rotationCycle, int durationMonths) {
         this.jobId = jobId;
@@ -28,7 +28,7 @@ public class CoOpPosting implements JobPosting{
         this.durationMonths = durationMonths;
     }
 
-    @Override public int getJobId()               { return jobId; }
+    @Override public String getJobId()               { return jobId; }
     @Override public String getTitle()               { return title; }
     @Override public String getCompany()             { return company; }
     @Override public String getLocation()            { return location; }

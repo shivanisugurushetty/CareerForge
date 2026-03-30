@@ -18,6 +18,8 @@ public class Employer extends User{
 
     public Employer(String userId, String firstName, String lastName, String email, String password) {
         super(userId, firstName, lastName, email, password);
+        this.companyName = "";
+        this.postedJobs = new ArrayList<>();
     }
 
     public String getCompanyName() {
@@ -28,14 +30,12 @@ public class Employer extends User{
         return postedJobs;
     }
 
-    // ---------- Behaviour ----------
     public void postJob(JobPosting job) {
         postedJobs.add(job);
     }
 
     @Override
     public String toString() {
-        // TODO Auto-generated method stub
         return super.toString() + " | Company: " + companyName;
     }
 
