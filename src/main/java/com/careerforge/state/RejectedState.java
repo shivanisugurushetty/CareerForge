@@ -1,6 +1,6 @@
 package main.java.com.careerforge.state;
 
-public class RejectedState {
+public class RejectedState implements ApplicationState {
 
     @Override
     public String getStateName() {

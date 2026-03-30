@@ -6,8 +6,10 @@ import java.util.List;
 import main.java.com.careerforge.builder.Resume;
 import main.java.com.careerforge.factory.JobPosting;
 import main.java.com.careerforge.model.Student;
+import main.java.com.careerforge.state.ApplicationState;
+import main.java.com.careerforge.state.DraftState;
 
-public class BaseApplication {
+public class BaseApplication implements ApplicationComponent {
 
     private String applicationId;
     private Student student;

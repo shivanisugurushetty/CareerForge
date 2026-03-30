@@ -2,7 +2,7 @@ package main.java.com.careerforge.state;
 
 import main.java.com.careerforge.decorator.BaseApplication;
 
-public class OfferState {
+public class OfferState implements ApplicationState {
 
     @Override
     public void accept(BaseApplication app) {

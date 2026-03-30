@@ -2,7 +2,7 @@ package main.java.com.careerforge.state;
 
 import main.java.com.careerforge.decorator.BaseApplication;
 
-public class SubmittedState {
+public class SubmittedState implements ApplicationState {
 
     @Override
     public void review(BaseApplication app) {

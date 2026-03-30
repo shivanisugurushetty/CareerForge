@@ -1,6 +1,6 @@
 package main.java.com.careerforge.state;
 
-public class WithdrawnState {
+public class WithdrawnState implements ApplicationState {
 
     @Override
     public String getStateName() {

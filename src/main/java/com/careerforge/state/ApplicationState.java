@@ -2,7 +2,7 @@ package main.java.com.careerforge.state;
 
 import main.java.com.careerforge.decorator.BaseApplication;
 
-public class ApplicationState {
+public interface ApplicationState {
 
     default void submit(BaseApplication app) {
         System.out.println("Invalid action: Cannot submit in " + getStateName() + " state.");

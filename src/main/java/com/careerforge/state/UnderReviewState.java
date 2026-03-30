@@ -2,7 +2,7 @@ package main.java.com.careerforge.state;
 
 import main.java.com.careerforge.decorator.BaseApplication;
 
-public class UnderReviewState {
+public class UnderReviewState implements ApplicationState  {
     
     @Override
     public void scheduleInterview(BaseApplication app) {

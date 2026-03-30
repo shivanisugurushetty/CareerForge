@@ -1,6 +1,6 @@
 package main.java.com.careerforge.decorator;
 
-public class ApplicationComponent {
+public interface ApplicationComponent {
 
     String getDescription();
     int getStrength();

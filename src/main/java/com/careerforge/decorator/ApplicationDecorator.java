@@ -1,6 +1,6 @@
 package main.java.com.careerforge.decorator;
 
-public class ApplicationDecorator implements ApplicationComponent {
+public abstract class ApplicationDecorator implements ApplicationComponent {
 
 
     protected ApplicationComponent wrappedComponent;
