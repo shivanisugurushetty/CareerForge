@@ -17,8 +17,8 @@ public class CoOpFactory extends JobPostingFactory{
     @Override
     public JobPosting createPosting(Map<String, String> details) {
         try {
-            String jobId           = details.get("jobId");
-            Date deadline       = new SimpleDateFormat("yyyy-MM-dd").parse(details.get("deadline"));
+            String jobId = details.get("jobId");
+            Date deadline = new SimpleDateFormat("yyyy-MM-dd").parse(details.get("deadline"));
             String rotationCycle = details.getOrDefault("rotationCycle", "6 months");
             int durationMonths  = Integer.parseInt(details.getOrDefault("durationMonths", "6"));
 

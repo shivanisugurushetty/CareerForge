@@ -18,10 +18,10 @@ public class InternshipFactory extends JobPostingFactory{
     @Override
     public JobPosting createPosting(Map<String, String> details) {
         try {
-            String jobId          = details.get("jobId");
-            Date deadline      = new SimpleDateFormat("yyyy-MM-dd").parse(details.get("deadline"));
-            String duration    = details.getOrDefault("duration", "3 months");
-            double stipend     = Double.parseDouble(details.getOrDefault("stipend", "0"));
+            String jobId = details.get("jobId");
+            Date deadline = new SimpleDateFormat("yyyy-MM-dd").parse(details.get("deadline"));
+            String duration  = details.getOrDefault("duration", "3 months");
+            double stipend = Double.parseDouble(details.getOrDefault("stipend", "0"));
             boolean acadCredit = Boolean.parseBoolean(details.getOrDefault("academicCredit", "false"));
 
             return new InternshipPosting(
