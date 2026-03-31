@@ -17,10 +17,10 @@ public class FullTimeFactory extends JobPostingFactory{
      */
     public JobPosting createPosting(Map<String, String> details) {
         try {
-            String jobId           = details.get("jobId");
-            Date deadline       = new SimpleDateFormat("yyyy-MM-dd").parse(details.get("deadline"));
-            double salaryMin    = Double.parseDouble(details.getOrDefault("salaryMin", "0"));
-            double salaryMax    = Double.parseDouble(details.getOrDefault("salaryMax", "0"));
+            String jobId = details.get("jobId");
+            Date deadline  = new SimpleDateFormat("yyyy-MM-dd").parse(details.get("deadline"));
+            double salaryMin = Double.parseDouble(details.getOrDefault("salaryMin", "0"));
+            double salaryMax = Double.parseDouble(details.getOrDefault("salaryMax", "0"));
             boolean hasBenefits = Boolean.parseBoolean(details.getOrDefault("hasBenefits", "false"));
             double signingBonus = Double.parseDouble(details.getOrDefault("signingBonus", "0"));
 
